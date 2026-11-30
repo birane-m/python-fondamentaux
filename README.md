@@ -1,6 +1,6 @@
 # Introduction à Python 3
 
-[![Tests Python](https://github.com/birane-m/intro-python3/actions/workflows/tests.yml/badge.svg)](https://github.com/birane-m/intro-python3/actions/workflows/tests.yml)
+[![Tests Python](https://github.com/birane-m/python-fondamentaux/actions/workflows/tests.yml/badge.svg)](https://github.com/birane-m/python-fondamentaux/actions/workflows/tests.yml)
 
 Solutions de quatre travaux pratiques du cours d’introduction à Python de l’Institut Galilée, Université Sorbonne Paris Nord.
 
@@ -20,8 +20,8 @@ Les exercices couvrent le traitement de fichiers, la programmation orientée obj
 **Python 3.10 ou supérieur.** NumPy et OpenCV sont nécessaires pour les images du TP4 et la démonstration complète. Les autres exercices utilisent la bibliothèque standard.
 
 ```bash
-git clone https://github.com/birane-m/intro-python3.git
-cd intro-python3
+git clone https://github.com/birane-m/python-fondamentaux.git
+cd python-fondamentaux
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
